@@ -39,6 +39,11 @@ style.textContent = `
   [data-testid="issue-view-layout-templates-views.ui.context.visible-hidden.ui.context-items"] summary {
     z-index: 95;
   }
+
+  /* Make the ticket number big so I can read it on your screenshare. */
+  a[data-testid="issue.views.issue-base.foundation.breadcrumbs.current-issue.item"] span {
+    font-size: 200%;
+  }
 `;
 style.id = 'jira-sticky-summary-styles';
 document.head.appendChild(style);
